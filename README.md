@@ -10,15 +10,7 @@ I build reliable, production-grade software for companies that can't afford down
 
 🚀 I spend my free time hunting bugs and shipping fixes to the open source tools I rely on daily, my small way of paying the community back.
 
-<table>
-<tr>
-<th width="33%"><code>php/php-src</code></th>
-<th width="33%"><code>symfony/*</code></th>
-<th width="33%"><code>laravel/framework</code></th>
-</tr>
-<tr>
-<td valign="top">
-
+**`php/php-src`**
 - [#25343](https://github.com/php/php-src/pull/25343): Fix GH-25340: ReflectionEnumBackedCase::getBackingValue() on non-backed case
 - [#24782](https://github.com/php/php-src/pull/24782): Fix GH-24777: Free cached chunks before failing on memory_limit
 - [#25870](https://github.com/php/php-src/pull/25870): Fix GH-25869: UrlBuilder::setHost() accepts forbidden host code points
@@ -30,9 +22,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#24614](https://github.com/php/php-src/pull/24614): Fix GH-24609: mysqlnd OK packets without info rejected on x32 builds
 - [#25012](https://github.com/php/php-src/pull/25012): Fix GH-25007: PFA named args in constant expression write out of bounds
 
-</td>
-<td valign="top">
-
+**`symfony/*`**
 - [symfony/ai#2961](https://github.com/symfony/ai/pull/2961): [Agent][Doctrine] Find the message store table when a schema filter excludes it
 - [symfony/ai#3013](https://github.com/symfony/ai/pull/3013): [Platform] Apply All and Count constraints to string-keyed arrays
 - [#69607](https://github.com/symfony/symfony/pull/69607): [DoctrineBridge] Read association mappings as objects in DoctrineOrmTypeGuesser
@@ -44,9 +34,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#68594](https://github.com/symfony/symfony/pull/68594): [AssetMapper] Add crossorigin to assets rendered with an integrity
 - [#68580](https://github.com/symfony/symfony/pull/68580): [Config] Fix dumping the JSON schema of enum nodes with a non-backed enum default
 
-</td>
-<td valign="top">
-
+**`laravel/framework`**
 - [#62299](https://github.com/laravel/framework/pull/62299): [13.x] Fix JSON:API resource collections wrapping plain objects
 - [#61859](https://github.com/laravel/framework/pull/61859): [13.x] Fix parallel testing with PHPUnit 13.4
 - [#61769](https://github.com/laravel/framework/pull/61769): [13.x] Fix `Builder::with()` when a null callback is passed explicitly
@@ -58,19 +46,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#61139](https://github.com/laravel/framework/pull/61139): [13.x] Avoid cross-slot reads when checking paused queues
 - [#60921](https://github.com/laravel/framework/pull/60921): [13.x] Fix appended accessors receiving null in toArray()
 
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<th width="33%"><code>grafana/grafana</code></th>
-<th width="33%"><code>ClickHouse/ClickHouse</code></th>
-<th width="33%"><code>prisma/orm</code></th>
-</tr>
-<tr>
-<td valign="top">
-
+**`grafana/grafana`**
 - [#137920](https://github.com/grafana/grafana/pull/137920): Alerting: Fix Alert list time sort across days
 - [#139365](https://github.com/grafana/grafana/pull/139365): Table: Use sets for filter list selection checks
 - [#139283](https://github.com/grafana/grafana/pull/139283): BarChart: Hide values in preset previews
@@ -82,9 +58,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#138555](https://github.com/grafana/grafana/pull/138555): Transformations: Include the transformation name in the row expander label
 - [#135980](https://github.com/grafana/grafana/pull/135980): Table: Recalculate footer when filtered rows change but count stays the same
 
-</td>
-<td valign="top">
-
+**`ClickHouse/ClickHouse`**
 - [#145264](https://github.com/ClickHouse/ClickHouse/pull/145264): Fix Trino `to_unixtime` of a `Date` after 2106
 - [#145558](https://github.com/ClickHouse/ClickHouse/pull/145558): Fix `accurateCastOrNull` to a tuple treating a NULL element as a conversion failure when its null map byte is not 1
 - [#145435](https://github.com/ClickHouse/ClickHouse/pull/145435): Fix implicit statistics after an unrelated `ALTER` when `auto_statistics_types` is repeated
@@ -96,9 +70,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#145295](https://github.com/ClickHouse/ClickHouse/pull/145295): Do not replace the dedicated `pco_decompress_fuzzer` with a `codec_by_method_fuzzer` instance
 - [#144124](https://github.com/ClickHouse/ClickHouse/pull/144124): Fix reading virtual columns of a `FileLog` table with no files
 
-</td>
-<td valign="top">
-
+**`prisma/orm`**
 - [#30809](https://github.com/prisma/orm/pull/30809): fix(targets): a Date created in another realm is accepted everywhere a user's value is written
 - [#30544](https://github.com/prisma/orm/pull/30544): fix(client): queries batched after a failing one reject instead of resolving undefined
 - [#30861](https://github.com/prisma/orm/pull/30861): fix(client-engine-runtime): a string, number or boolean in a Json field is sent as a parameter
@@ -110,19 +82,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#30598](https://github.com/prisma/orm/pull/30598): fix(target-postgres): ilike and fullTextMatches accept a nullable text column
 - [#30522](https://github.com/prisma/orm/pull/30522): fix(mongo-orm): inc and mul are offered on nullable number fields
 
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<th width="33%"><code>nodejs/node</code></th>
-<th width="33%"><code>vuejs/core</code></th>
-<th width="33%"><code>react/*</code></th>
-</tr>
-<tr>
-<td valign="top">
-
+**`nodejs/node`**
 - [#67044](https://github.com/nodejs/node/pull/67044): dns: propagate ares_dns_write() failure status
 - [#67162](https://github.com/nodejs/node/pull/67162): lib: end --eval crypto wrapper code with a newline
 - [#67212](https://github.com/nodejs/node/pull/67212): tls: pop errors from failed session parsing
@@ -134,9 +94,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#66550](https://github.com/nodejs/node/pull/66550): test_runner: report load errors with --test-isolation=none
 - [#66314](https://github.com/nodejs/node/pull/66314): http2: submit RST_STREAM before emitting 'aborted'
 
-</td>
-<td valign="top">
-
+**`vuejs/core`**
 - [#16165](https://github.com/vuejs/core/pull/16165): fix(compiler-core): reset pre and v-pre state when parsing starts
 - [#16325](https://github.com/vuejs/core/pull/16325): fix(runtime-vapor): create the app root without a parent instance
 - [#15634](https://github.com/vuejs/core/pull/15634): fix(runtime-core): detect new prop keys when comparing full props
@@ -148,9 +106,7 @@ I build reliable, production-grade software for companies that can't afford down
 - [#15340](https://github.com/vuejs/core/pull/15340): fix(runtime-vapor): set value as attribute so form reset restores it
 - [#15283](https://github.com/vuejs/core/pull/15283): fix(runtime-vapor): dispose component v-for item resources on removal
 
-</td>
-<td valign="top">
-
+**`react/*`**
 - [react/react-native#61003](https://github.com/react/react-native/pull/61003): Respect extrapolate clamp in native driver color interpolation
 - [react/react-native#60263](https://github.com/react/react-native/pull/60263): [iOS] Fix maintainVisibleContentPosition reusing a stale anchor
 - [react/react-native#60357](https://github.com/react/react-native/pull/60357): Expose Switch, ProgressBar, SafeAreaView, Modal and VirtualView headers via prefab
@@ -161,10 +117,6 @@ I build reliable, production-grade software for companies that can't afford down
 - [react/react-native#60171](https://github.com/react/react-native/pull/60171): Reset nextFocusLeft when recycling Android views
 - [react/react-native#59844](https://github.com/react/react-native/pull/59844): Stop naming C++ TurboModule invokers with reserved identifiers
 - [react/react-native#60065](https://github.com/react/react-native/pull/60065): Name the right env var in Fantom's heap snapshot error
-
-</td>
-</tr>
-</table>
 
 ---
 
