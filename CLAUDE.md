@@ -4,16 +4,24 @@ GitHub profile README. `README.md` is the only content that matters, it renders 
 
 ## Rules
 
-- "Latest contributions" has one section per watched repo, each its own `**\`owner/repo\`**` heading (repo name in
-  backticks) followed by a list, in this fixed order:
-  1. `php/php-src`: the 5 most recently merged PRs by this account, hard cap of 5.
-  2. `laravel/framework`: every merged PR by this account, no cap.
-  3. `symfony/*`: the 10 most recently merged PRs by this account across `symfony/symfony` and every other `symfony/*`
-     package (e.g. `symfony/ai`), hard cap of 10. Entries from a non-core package use `symfony/pkg#N` as link text.
-  4. `nodejs/node`: the 5 most recently merged PRs by this account, hard cap of 5.
-  5. `vuejs/core`: the 5 most recently merged PRs by this account, hard cap of 5.
-  6. `react/react`: the 5 most recently merged PRs by this account, hard cap of 5.
-  7. `react/react-native`: the 5 most recently merged PRs by this account, hard cap of 5.
+- "Latest contributions" is three HTML tables, each one row of three columns (`<th width="33%"><code>owner/repo</code></th>`
+  headings, then `<td valign="top">` cells holding a markdown list with a blank line before and after it). One column
+  per watched repo, in this fixed order:
+  - Row 1:
+    1. `php/php-src`: the 10 most recently merged PRs by this account, hard cap of 10.
+    2. `symfony/*`: the 10 most recently merged PRs by this account across `symfony/symfony` and every other
+       `symfony/*` package (e.g. `symfony/ai`), hard cap of 10. Entries from a non-core package use `symfony/pkg#N` as
+       link text.
+    3. `laravel/framework`: the 10 most recently merged PRs by this account, hard cap of 10.
+  - Row 2:
+    1. `grafana/grafana`: the 10 most recently merged PRs by this account, hard cap of 10.
+    2. `ClickHouse/ClickHouse`: the 10 most recently merged PRs by this account, hard cap of 10.
+    3. `prisma/orm`: the 10 most recently merged PRs by this account, hard cap of 10.
+  - Row 3:
+    1. `nodejs/node`: the 10 most recently merged PRs by this account, hard cap of 10.
+    2. `vuejs/core`: the 10 most recently merged PRs by this account, hard cap of 10.
+    3. `react/*`: the 10 most recently merged PRs by this account across `react/react` and `react/react-native`, hard
+       cap of 10. Entries from `react/react-native` use `react/react-native#N` as link text.
 - Sort each section by merge date, newest first. That is the only sort key.
 - Format per entry: `- [#N](url): title`.
 - To refresh a section: `gh search prs --author=lazerg --repo=<owner/repo> --merged --json number,title,url`, then
